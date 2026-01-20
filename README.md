@@ -33,3 +33,7 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-000000?style=for-the-badge)
 ![DAX](https://img.shields.io/badge/DAX-000000?style=for-the-badge)
 
+---
+
+## Portfólio
+🚧 Em desenvolvimento — projetos sendo adicionados
